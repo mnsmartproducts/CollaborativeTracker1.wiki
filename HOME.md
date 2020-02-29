@@ -88,7 +88,7 @@ Con el mapeo de los principales ejes de transmisión potenciales del virus:
 **Cómo funciona** <br>
 El usuario no necesita identificarse. Solo necesita compartir los **lugares de entrada y salida** en la red de transporte público que usa y informar **con qué frecuencia** viaja a lo largo de esta ruta. <br>
 
-El usuario aún necesita informar si está "sin síntomas", si "siente los síntomas, pero no ha confirmado la contaminación" o si se trata de un "caso confirmado de contaminación". <br>
+El usuario también necesita informar si está "sin síntomas", si "siente los síntomas, pero no ha confirmado la contaminación" o si se trata de un "caso confirmado de contaminación". <br>
 
 En el transcurso de la epidemia, se le pedirá al usuario que actualice estas informaciones **con un clic**, cada vez que reciba una notificación por teléfono. <br>
 
