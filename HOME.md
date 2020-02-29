@@ -69,7 +69,7 @@ Collaborate to publicize the initiative <br>
 <a name="spanish"></a> 
 
 ### COVID-19 CollaborativeTracker (Rastreador colaborativo)
-* Herramienta de colaboración para mapear la transmisión de COVID-19 en rutas públicas. *
+*Herramienta de colaboración para mapear la transmisión de COVID-19 en rutas públicas.*
 <br>
 
 **¿Qué es?** <br>
