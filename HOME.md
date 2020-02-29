@@ -40,23 +40,22 @@ Over the course of the epidemic, the user will be asked to update this informati
 The software draws a series of heat maps and graphical guidelines for laypeople and specialists, among them the "routes with the greatest circulation of the virus" and the history of the evolution of contagion on these routes.
 <br>
 
+**License to use** <br>
+The software is available to the international community under the **MIT** modality at [github.com/imagine-apps/COVID-19](https://imagine-apps.github.io/COVID-19/). <br>
+
 **Supporters** <br>
 The following organizations and companies support the initiative:<br>
+  - **Hospital Albert Einstein, São Paulo, Brazil.** (contact in progress)
+  - **COVID-19 technical monitoring committee at the Brazilian Ministry of Health** (contact in progress)
+  - **COVID-19 technical follow-up commission in the São Paulo State Government** (contact in progress)
+Collaborate with technical advice on the recommended health protocols. <br>
 
-They collaborate with technical advice on the recommended health protocols. <br>
-  - **Albert Eisntein Hospital** (contact in progress)
-  - **COVID-19 technical monitoring committee at the Ministry of Health** (contact in progress) <br>
-  - **COVID-19 technical follow-up commission in the São Paulo State Government** (contact in progress) <br>
-
-They collaborate with infrastructure and technical assistance in development open to the developer community.
   - **RedHat-IBM** (contact in progress) <br>
   - **AWS-Amazon** (contact in progress) <br>
+Collaborate with infrastructure and technical assistance in development open to the developer community.
 
-Collaborate to publicize the initiative <br>
   - **Communication vehicle 1** <br>
-
-**License to use** <br>
-The software is available to the international community under the **creative commons** modality at [github.com/imagine-apps/COVID-19▪(https://imagine-apps.github.io/COVID-19/).
+Collaborate to publicize the initiative <br>
 
 <br>
 <p align="center"><a href="#start">back</a></p>
