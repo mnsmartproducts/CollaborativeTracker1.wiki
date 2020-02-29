@@ -24,10 +24,10 @@
 <br>
 
 **What is?** <br>
-**Open source software** application that maps the transmission potential of COVID-19 on public transport routes. <br> <br>
+**Open source software** application that maps the transmission potential of COVID-19 on public transport routes. <br>
 
 **How** <br>
-Throughout the evolution of the epidemic, the software collects information from collaborating users and displays real-time maps of **current status** and **evolution history** of human transmission of the COVID-19 virus on public transport of a city. <br><
+Throughout the evolution of the epidemic, the software collects information from collaborating users and displays real-time maps of **current status** and **evolution history** of human transmission of the COVID-19 virus on public transport of a city. <br>
 
 **Why** <br>
 With the mapping of the main potential transmission axes of the virus:
