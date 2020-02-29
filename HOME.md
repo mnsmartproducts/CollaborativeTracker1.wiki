@@ -67,6 +67,7 @@ The following organizations and companies support the initiative:<br>
 
 
 <a name="spanish"></a> 
+<br>
 
 ### COVID-19 CollaborativeTracker (Rastreador colaborativo)
 *Herramienta de colaboración para mapear la transmisión de COVID-19 en rutas públicas.*
