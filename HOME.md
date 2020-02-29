@@ -6,7 +6,9 @@
     ·
     <a href="#chinese">Chinese (Simplified)</a>
 </p>
+
 <br>
+
 ### COVID-19 CollaborativeTracker
 *Collaborative tool to map COVID-19's transmission on public routes.* 
 <br><br>
