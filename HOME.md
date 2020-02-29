@@ -4,8 +4,6 @@
 *Collaborative tool to map COVID-19's transmission on public routes.*<br>
 
 <p>
-    <a href="#english">English</a>
-    ·
     <a href="#spanish">Spanish</a>
     ·
     <a href="#portuguese">Portuguese</a>
