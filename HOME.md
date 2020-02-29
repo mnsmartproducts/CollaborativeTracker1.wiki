@@ -17,7 +17,7 @@
 <br>
 
 **What is?** <br>
-**Open source software** application that maps the transmission potential of COVID-19 on public transport routes. <br>
+**Open-source software** application that maps the transmission potential of COVID-19 on public transport routes. <br>
 
 **How** <br>
 Throughout the evolution of the epidemic, the software collects information from collaborating users and displays real-time maps of **current status** and **evolution history** of human transmission of the COVID-19 virus on public transport of a city. <br>
@@ -26,7 +26,7 @@ Throughout the evolution of the epidemic, the software collects information from
 With the mapping of the main potential transmission axes of the virus:
   - **Users of the application** can trace alternative routes of public transport to temporarily avoid circulation on the routes with the greatest potential for transmission.
   - **Companies** can plan remote work routines for employees who travel the routes with the greatest potential for transmission.
-  - **Transport companies** can invest in the protection of employees who work on the routes with the greatest potential for transmission to reduce the economic impacts on fleet operation.
+  - **Transport companies** can invest in the protection of employees who work on the routes with the greatest potential for transmission to reduce the economic impacts on the operation.
   - **Health authorities** can access data to more efficiently plan their care awareness campaigns to prevent transmission and to reduce the negative impacts of the disease. <br>
 
 **How it works** <br>
@@ -69,15 +69,58 @@ The software is available to the international community under the **creative co
 
 <a name="spanish"></a> 
 
-### COVID-19 CollaborativeTracker (Spanish)
-*Ferramenta colaborativa para mapeamento da transmissão do COVID-19 em locais públicos.* 
+### COVID-19 CollaborativeTracker (Rastreador colaborativo)
+* Herramienta de colaboración para mapear la transmisión de COVID-19 en rutas públicas. *
 <br>
+
+**¿Qué es?** <br>
+**Aplicación de software de código abierto** que mapea el potencial de transmisión de COVID-19 en las rutas de transporte público. <br>
+
+**Cómo** <br>
+A lo largo de la evolución de la epidemia, el software recopila información de usuarios colaboradores y muestra mapas en tiempo real del ** estado actual ** y del ** historial de evolución ** de la transmisión humana del virus COVID-19 en el transporte público de una ciudad. <br>
+
+**Por qué** <br>
+Con el mapeo de los principales ejes de transmisión potenciales del virus:
+  - **Los usuarios de la aplicación** pueden rastrear rutas alternativas de transporte público para evitar temporalmente la circulación en las rutas con mayor potencial de transmisión.
+  - **Las compañías** pueden planificar rutinas de trabajo remotas para los empleados que viajan por las rutas con mayor potencial de transmisión.
+  - **Las empresas de transporte** pueden invertir en la protección de los empleados que trabajan en las rutas con el mayor potencial de transmisión para reducir los impactos económicos en la operación.
+  - **Las autoridades sanitarias** pueden acceder a los datos para planificar de manera más eficiente sus campañas de concientización sobre la atención para prevenir la transmisión y reducir los impactos negativos de la enfermedad. <br>
+
+**Cómo funciona** <br>
+El usuario no necesita identificarse. Solo necesita compartir los **lugares de entrada y salida** en la red de transporte público que usa y estimar **con qué frecuencia** viaja a lo largo de esta ruta. <br>
+
+El usuario aún necesita informar si está "sin síntomas", si "siente los síntomas, pero no ha confirmado la contaminación" o si se trata de un "caso confirmado de contaminación". <br>
+
+En el transcurso de la epidemia, se le pedirá al usuario que actualice esta información **con un clic**, cada vez que reciba una notificación por teléfono. <br>
+
+**Mapas y gráficos** <br>
+El software dibuja una serie de mapas de calor y pautas gráficas para laicos y especialistas, entre ellos las "rutas con mayor circulación del virus" y la historia de la evolución del contagio en estas rutas.
+<br>
+
+**Partidarios** <br>
+Las siguientes organizaciones y empresas apoyan la iniciativa: <br>
+
+Colaboran con asesoramiento técnico sobre los protocolos de salud recomendados. <br>
+  - **Hospital Albert Eisntein** (contacto en curso)
+  - **Comité de seguimiento técnico de COVID-19 en el Ministerio de Salud** (contacto en curso) <br>
+  - **Comisión de seguimiento técnico COVID-19 en el Gobierno del Estado de São Paulo** (contacto en curso) <br>
+
+Colaboran con infraestructura y asistencia técnica en el desarrollo abierto a la comunidad de desarrolladores.
+  - **RedHat-IBM** (contacto en progreso) <br>
+  - **AWS-Amazon** (contacto en progreso) <br>
+
+Colaborar para dar a conocer la iniciativa <br>
+  - **Vehículo de comunicación 1** <br>
+
+**Licencia de uso** <br>
+El software está disponible para la comunidad internacional bajo la modalidad **creative commons** en [github.com/imagine-apps/COVID-19▪(https://imagine-apps.github.io/COVID-19/).
 
 <p align="center"><a href="#start">volver</a></p>
 
-## <br>
+## 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
 
 
 <a name="portuguese"></a> 
@@ -132,7 +175,7 @@ O software está disponível à comunidade internacional sob a modalidade **crea
 <br> 
 <p align="center"><a href="#start">voltar</a></p>
 
-## <br>
+##
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
