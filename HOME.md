@@ -1,5 +1,5 @@
 <a name="start"></a> 
-## COVID-19 CollaborativeTracker
+### COVID-19 CollaborativeTracker
 *Collaborative tool to map COVID-19's transmission on public routes.* 
 <br><br>
 
