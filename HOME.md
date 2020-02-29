@@ -1,5 +1,5 @@
 ### COVID-19 CollaborativeTracker
-<br>
+Collaborative tool to map COVID-19's transmission on public routes. <br><br>
 
 **O que é** <br>
 Aplicação de **software de código aberto** que mapeia o potencial de transmissão do COVID-19 nos trajetos de transportes públicos. <br><br> 
