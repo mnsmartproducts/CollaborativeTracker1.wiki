@@ -41,7 +41,7 @@ The software draws a series of heat maps and graphical guidelines for laypeople 
 <br>
 
 **License to use** <br>
-The software is available to the international community under the **MIT** modality at [github.com/imagine-apps/COVID-19](https://imagine-apps.github.io/COVID-19/). <br>
+The software is available to the international community under the **MIT** modality at [github.com/imagine-apps/COVID-19](https://github.com/imagine-apps/COVID-19). <br>
 
 **Supporters** <br>
 The following organizations and companies support the initiative:<br>
