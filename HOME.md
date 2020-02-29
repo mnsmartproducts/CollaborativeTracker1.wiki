@@ -2,6 +2,36 @@
 *Collaborative tool to map COVID-19's transmission on public routes.* 
 <br><br>
 
+<p align="center">
+  <a href="Logo"> 
+    <img src="/docs/img/covid19_logo1.png" alt="Logo">
+  </a>
+</p>
+<p align="center">
+    <a href="https://github.com/imagine-apps/COVID-19">Spanish</a>
+    ·
+    <a href="https://github.com/imagine-apps/COVID-19/issues">Portuguese</a>
+    ·
+    <a href="https://github.com/imagine-apps/COVID-19/issues">Chinese (Simplified)</a>
+</p>
+
+
+
+
+<br>
+<p align="center"><a href="#start">back</a></p>
+
+## <br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+<a name="portuguese"></a> 
+
+### COVID-19 CollaborativeTracker
+*Ferramenta colaborativa para mapeamento da transmissão do COVID-19 em locais públicos.* 
+<br>
+
 **O que é** <br>
 Aplicação de **software de código aberto** que mapeia o potencial de transmissão do COVID-19 nos trajetos de transportes públicos. <br><br> 
 
@@ -44,5 +74,12 @@ Colaboram com a divulgação da iniciativa <br>
 
 **Licença de uso**  <br>
 O software está disponível à comunidade internacional sob a modalidade **creative commons** em [github.com/imagine-apps/COVID-19](https://imagine-apps.github.io/COVID-19/). 
+
+<br>
+<p align="center"><a href="#start">voltar</a></p>
+
+## <br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
 ...
