@@ -47,7 +47,7 @@ The following organizations and companies support the initiative:<br>
     - **COVID-19 technical monitoring committee at the Brazilian Ministry of Health** (contact in progress)
     - **COVID-19 technical follow-up commission in the São Paulo State Government** (contact in progress) <br>
 
-  - Collaborate with infrastructure and technical assistance in development open to the developer community.
+  - Collaborate with infrastructure and technical assistance to the software developer community.
     - **RedHat-IBM** (contact in progress)
     - **AWS-Amazon** (contact in progress) <br>
 
@@ -161,7 +161,7 @@ As seguintes organizações e empresas apoiam a iniciativa: <br>
     - **Comissão técnica de acompanhamento do COVID-19 no Ministério da Saúde** (contato em andamento) <br>
     - **Comissão técnica de acompanhamento do COVID-19 no Governo do Estado de São Paulo** (contato em andamento) <br>
 
-  - Colaboram com infraestrutura e assessoria técnica no desenvolvimento aberto à comunidade de desenvolvedores. <br>
+  - Colaboram com infraestrutura e assessoria técnica à comunidade de desenvolvedores de software. <br>
     - **RedHat-IBM** (contato em andamento) <br>
     - **AWS-Amazon** (contato em andamento) <br>
 
