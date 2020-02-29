@@ -1,4 +1,4 @@
-### COVID-19 
+### COVID-19 CollaborativeTracker
 
 **O que é** <br>
 Aplicação de **software de código aberto** que mapeia o potencial de transmissão do COVID-19 nos trajetos de transportes públicos. <br><br> 
