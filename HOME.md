@@ -1,22 +1,13 @@
 ### COVID-19 CollaborativeTracker
 *Collaborative tool to map COVID-19's transmission on public routes.* 
-<br><br>
-
+<br>
 <p align="center">
-  <a href="Logo"> 
-    <img src="/docs/img/covid19_logo1.png" alt="Logo">
-  </a>
-</p>
-<p align="center">
-    <a href="https://github.com/imagine-apps/COVID-19">Spanish</a>
+    <a href="#spanish">Spanish</a>
     ·
-    <a href="https://github.com/imagine-apps/COVID-19/issues">Portuguese</a>
+    <a href="#portuguese">Portuguese</a>
     ·
-    <a href="https://github.com/imagine-apps/COVID-19/issues">Chinese (Simplified)</a>
+    <a href="#chinese">Chinese (Simplified)</a>
 </p>
-
-
-
 
 <br>
 <p align="center"><a href="#start">back</a></p>
