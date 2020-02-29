@@ -11,6 +11,50 @@
     <a href="#chinese">Chinese (Simplified)</a>
 </p>
 
+** What is **?
+** Open source software ** application that maps the transmission potential of COVID-19 on public transport routes. <br> <br>
+
+** How **
+Throughout the evolution of the epidemic, the software collects information from collaborating users and displays real-time maps of ** current status ** and ** evolution history ** of human transmission of the COVID-19 virus on public transport. a location. <br> <br>
+
+** Why **
+With the mapping of the main potential transmission axes of the virus:
+  - ** Users of the application ** can trace alternative routes of public transport to temporarily avoid circulation on the routes with the greatest potential for transmission.
+  - ** Companies ** can plan remote work routines for employees who travel the routes with the greatest potential for transmission.
+  - ** Transport companies ** can invest in the protection of employees who work on the routes with the greatest potential for transmission to reduce the economic impacts on fleet operation.
+  - ** Health authorities ** can access data to more efficiently plan their care awareness campaigns to prevent transmission and to reduce the negative impacts of the disease. <br> <br>
+
+** How it works ** <br>
+The user does not need to identify himself. He just needs to share the ** places of entry and exit ** in the public transport network he uses and estimate ** how often ** he travels along this route. <br>
+
+The user still needs to inform if he is "without symptoms", if he "feels the symptoms, but has not confirmed the contamination" or if it is a "confirmed case of contamination". <br>
+
+Over the course of the epidemic, the user will be asked to update this information ** with one click **, each time they receive a notification on the phone. <br> <br>
+
+** Maps and graphics ** <br>
+The software draws a series of heat maps and graphical guidelines for laypeople and specialists, among them the "routes with the greatest circulation of the virus" and the history of the evolution of contagion on these routes.
+<br> <br>
+
+** Supporters ** <br>
+The following organizations and companies support the initiative:
+
+They collaborate with technical advice on the recommended health protocols. <br>
+  - ** Albert Eisntein Hospital ** (contact in progress)
+  - ** COVID-19 technical monitoring committee at the Ministry of Health ** (contact in progress) <br>
+  - ** COVID-19 technical follow-up commission in the São Paulo State Government ** (contact in progress) <br>
+
+They collaborate with infrastructure and technical assistance in development open to the developer community.
+  - ** RedHat-IBM ** (contact in progress) <br>
+  - ** AWS-Amazon ** (contact in progress) <br>
+
+Collaborate to publicize the initiative <br>
+  - ** Communication vehicle 1 ** <br>
+<br> <br>
+
+** License to use ** <br>
+The software is available to the international community under the ** creative commons ** modality at [github.com/imagine-apps/COVID-19▪(https://imagine-apps.github.io/COVID-19/).
+
+
 
 <a name="spanish"></a> 
 
@@ -23,11 +67,6 @@
 ## <br>
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-
-
-
-
-
 
 
 <a name="portuguese"></a> 
@@ -86,4 +125,13 @@ O software está disponível à comunidade internacional sob a modalidade **crea
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
-...
+
+<a name="chinese"></a> 
+
+### COVID-19 CollaborativeTracker (Chinese)
+*Ferramenta colaborativa para mapeamento da transmissão do COVID-19 em locais públicos.* 
+<br>
+
+<p align="center"><a href="#start">back</a></p>
+
+## <br>
