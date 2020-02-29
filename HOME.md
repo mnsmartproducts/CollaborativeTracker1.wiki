@@ -8,7 +8,7 @@ Ao longo da evolução da epidemia, o software colhe informações dos usuários
 
 **Para que** <br>
 Com o mapeamento dos principais eixos de transmissão potencial do vírus: 
-  - **Usuários da aplicação** podem tracar trajetos alternativos de transprte público para evitar temporariamente a circulação nas rotas de maior potencial de transmissão.
+  - **Usuários da aplicação** podem traçar trajetos alternativos de transporte público para evitar temporariamente a circulação nas rotas de maior potencial de transmissão.
   - **Empresas** podem planejar rotinas de trabalho remoto para colaboradores que transitam pelas rotas de maior potencial de transmissão. 
   - **Empresas de transporte** podem investir na proteção de funcionários que trabalham nas rotas de maior potencial de transmissão para reduzir os impactos econômicos na operação da frotas.
   - **Autoridades sanitárias** podem acessar dados para planejar com mais eficiência suas campanhas de conscientização sobre os cuidados para evitar a transmissão e para reduzir os impactos negativos da doença. <br><br>
