@@ -81,16 +81,16 @@ A lo largo de la evolución de la epidemia, el software recopila información de
 **Por qué** <br>
 Con el mapeo de los principales ejes de transmisión potenciales del virus:
   - **Los usuarios de la aplicación** pueden rastrear rutas alternativas de transporte público para evitar temporalmente la circulación en las rutas con mayor potencial de transmisión.
-  - **Las compañías** pueden planificar rutinas de trabajo remotas para los empleados que viajan por las rutas con mayor potencial de transmisión.
-  - **Las empresas de transporte** pueden invertir en la protección de los empleados que trabajan en las rutas con el mayor potencial de transmisión para reducir los impactos económicos en la operación.
+  - **Las compañías** pueden planificar rutinas de trabajo remoto para los empleados que viajan por las rutas con mayor potencial de transmisión.
+  - **Las empresas de transporte** pueden invertir en la protección de los empleados que trabajan en las rutas con el mayor potencial de transmisión para reducir los impactos económicos en sus operaciones.
   - **Las autoridades sanitarias** pueden acceder a los datos para planificar de manera más eficiente sus campañas de concientización sobre la atención para prevenir la transmisión y reducir los impactos negativos de la enfermedad. <br>
 
 **Cómo funciona** <br>
-El usuario no necesita identificarse. Solo necesita compartir los **lugares de entrada y salida** en la red de transporte público que usa y estimar **con qué frecuencia** viaja a lo largo de esta ruta. <br>
+El usuario no necesita identificarse. Solo necesita compartir los **lugares de entrada y salida** en la red de transporte público que usa y informar **con qué frecuencia** viaja a lo largo de esta ruta. <br>
 
 El usuario aún necesita informar si está "sin síntomas", si "siente los síntomas, pero no ha confirmado la contaminación" o si se trata de un "caso confirmado de contaminación". <br>
 
-En el transcurso de la epidemia, se le pedirá al usuario que actualice esta información **con un clic**, cada vez que reciba una notificación por teléfono. <br>
+En el transcurso de la epidemia, se le pedirá al usuario que actualice estas informaciones **con un clic**, cada vez que reciba una notificación por teléfono. <br>
 
 **Mapas y gráficos** <br>
 El software dibuja una serie de mapas de calor y pautas gráficas para laicos y especialistas, entre ellos las "rutas con mayor circulación del virus" y la historia de la evolución del contagio en estas rutas.
@@ -99,20 +99,19 @@ El software dibuja una serie de mapas de calor y pautas gráficas para laicos y 
 **Licencia de uso** <br>
 El software está disponible para la comunidad internacional bajo la modalidad [MIT License](https://github.com/imagine-apps/COVID-19/blob/master/LICENSE.txt). <br>
 
-
-**Partidarios** <br>
+**Colaboradores** <br>
 Las siguientes organizaciones y empresas apoyan la iniciativa: <br>
 
   - Colaboran con asesoramiento técnico sobre los protocolos de salud recomendados. <br>
     - **Hospital Albert Eisntein, São Paulo, Brazil.** (contacto en curso)
-    - **Comité de seguimiento técnico de COVID-19 en el Ministerio de Salud.** (contacto en curso) <br>
-    - **Comisión de seguimiento técnico COVID-19 en el Gobierno del Estado de São Paulo.** (contacto en curso) <br>
+    - **Ministerio de Salud de Brasil - Comisión de seguimiento técnico de COVID-19.** (contacto en curso) <br>
+    - **Gobierno del Estado de São Paulo - Comisión de seguimiento técnico COVID-19.** (contacto en curso) <br>
 
-  - Colaboran con infraestructura y asistencia técnica en el desarrollo abierto a la comunidad de desarrolladores.
+  - Colaboran con infraestructura y asistencia técnica a la comunidad de desarrolladores de software.
     - **RedHat-IBM** (contacto en progreso)
     - **AWS-Amazon** (contacto en progreso) <br>
 
-  - Colaborar para dar a conocer la iniciativa <br>
+  - Colaboran para dar a conocer la iniciativa <br>
     - **Vehículo de comunicación 1** <br>
 
 <p align="center"><a href="#start">volver</a></p>
