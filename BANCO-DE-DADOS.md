@@ -1,4 +1,3 @@
-## BANCO DE DADOS
 
 **TABELA DE USUÁRIOS**
   - ID / Telefone
