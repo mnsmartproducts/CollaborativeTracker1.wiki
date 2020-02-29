@@ -9,6 +9,8 @@
     <a href="#chinese">Chinese (Simplified)</a>
 </p>
 
+<br><br>
+
 <a name="english"></a> 
 
 ### COVID-19 CollaborativeTracker
