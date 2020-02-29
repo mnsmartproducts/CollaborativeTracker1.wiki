@@ -58,7 +58,7 @@ Collaborate to publicize the initiative <br>
 The software is available to the international community under the **creative commons** modality at [github.com/imagine-apps/COVID-19▪(https://imagine-apps.github.io/COVID-19/).
 
 <br>
-<p align="center"><a href="#start">voltar</a></p>
+<p align="center"><a href="#start">back</a></p>
 
 ## <br>
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
@@ -72,7 +72,7 @@ The software is available to the international community under the **creative co
 *Ferramenta colaborativa para mapeamento da transmissão do COVID-19 em locais públicos.* 
 <br>
 
-<p align="center"><a href="#start">back</a></p>
+<p align="center"><a href="#start">volver</a></p>
 
 ## <br>
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
