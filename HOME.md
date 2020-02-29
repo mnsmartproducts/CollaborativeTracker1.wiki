@@ -1,8 +1,4 @@
 <a name="start"></a> 
-
-### COVID-19 CollaborativeTracker
-*Collaborative tool to map COVID-19's transmission on public routes.* 
-<br>
 <p align="center">
     <a href="#spanish">Spanish</a>
     ·
@@ -10,6 +6,10 @@
     ·
     <a href="#chinese">Chinese (Simplified)</a>
 </p>
+<br>
+### COVID-19 CollaborativeTracker
+*Collaborative tool to map COVID-19's transmission on public routes.* 
+<br><br>
 
 **What is?** <br>
 **Open source software** application that maps the transmission potential of COVID-19 on public transport routes. <br> <br>
