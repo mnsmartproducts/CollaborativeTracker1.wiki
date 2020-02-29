@@ -62,10 +62,3 @@
      - Gráfico com evolução do potencial de transmissão por rota. 
 <br>
 
-## MÓDULO DE ALGORITMOS
-
-**Cálculo do potencial de transmissão da rota (TP)**
-  - **DETALHES**
-     - Versionamento do TP 
-
-<br>
