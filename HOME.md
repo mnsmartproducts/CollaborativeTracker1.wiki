@@ -1,3 +1,5 @@
+<a name="start"></a> 
+
 ### COVID-19 CollaborativeTracker
 *Collaborative tool to map COVID-19's transmission on public routes.* 
 <br>
@@ -9,12 +11,23 @@
     <a href="#chinese">Chinese (Simplified)</a>
 </p>
 
+
+<a name="spanish"></a> 
+
+### COVID-19 CollaborativeTracker (Spanish)
+*Ferramenta colaborativa para mapeamento da transmissão do COVID-19 em locais públicos.* 
 <br>
+
 <p align="center"><a href="#start">back</a></p>
 
 ## <br>
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+
+
+
 
 
 <a name="portuguese"></a> 
