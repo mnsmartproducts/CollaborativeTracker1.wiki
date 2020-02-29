@@ -1,4 +1,9 @@
-<a name="start"></a> 
+<a name="start"></a>
+<br>
+
+### COVID-19 CollaborativeTracker
+*Collaborative tool to map COVID-19's transmission on public routes.* 
+
 <p>
     <a href="#english">English</a>
     ·
@@ -12,8 +17,8 @@
 
 <a name="english"></a> 
 
-### COVID-19 CollaborativeTracker
-*Collaborative tool to map COVID-19's transmission on public routes.* 
+
+
 <br>
 
 **What is?** <br>
@@ -124,6 +129,7 @@ Las siguientes organizaciones y empresas apoyan la iniciativa: <br>
 
 
 <a name="portuguese"></a> 
+<br>
 
 ### COVID-19 CollaborativeTracker (Mapeamento Colaborativo)
 *Ferramenta colaborativa para mapeamento da transmissão do COVID-19 em locais públicos.* 
@@ -178,6 +184,7 @@ As seguintes organizações e empresas apoiam a iniciativa: <br>
 
 
 <a name="chinese"></a> 
+<br>
 
 ### COVID-19 CollaborativeTracker (Chinese)
 *Ferramenta colaborativa para mapeamento da transmissão do COVID-19 em locais públicos.* 
