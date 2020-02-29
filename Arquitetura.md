@@ -1,4 +1,3 @@
-## ARQUITETURA 
 
 **CÓDIGO** <br>
   - Arquitetura em microserviços
