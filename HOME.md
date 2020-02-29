@@ -1,5 +1,5 @@
 ### COVID-19 CollaborativeTracker
-#### *Collaborative tool to map COVID-19's transmission on public routes* 
+*Collaborative tool to map COVID-19's transmission on public routes.* 
 <br><br>
 
 **O que é** <br>
