@@ -48,15 +48,14 @@ The following organizations and companies support the initiative:<br>
   - Collaborate with technical advice on the recommended health protocols.
     - **Hospital Albert Einstein, São Paulo, Brazil.** (contact in progress)
     - **COVID-19 technical monitoring committee at the Brazilian Ministry of Health** (contact in progress)
-    - **COVID-19 technical follow-up commission in the São Paulo State Government** (contact in progress)
+    - **COVID-19 technical follow-up commission in the São Paulo State Government** (contact in progress) <br>
 
+  - Collaborate with infrastructure and technical assistance in development open to the developer community.
+    - **RedHat-IBM** (contact in progress)
+    - **AWS-Amazon** (contact in progress) <br>
 
-  - **RedHat-IBM** (contact in progress) <br>
-  - **AWS-Amazon** (contact in progress) <br>
-Collaborate with infrastructure and technical assistance in development open to the developer community.
-
-  - **Communication vehicle 1** <br>
-Collaborate to publicize the initiative <br>
+  - Collaborate to publicize the initiative <br>
+    - **Communication vehicle 1** <br>
 
 <br>
 <p align="center"><a href="#start">back</a></p>
