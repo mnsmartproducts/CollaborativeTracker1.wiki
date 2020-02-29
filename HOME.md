@@ -96,23 +96,24 @@ En el transcurso de la epidemia, se le pedirá al usuario que actualice esta inf
 El software dibuja una serie de mapas de calor y pautas gráficas para laicos y especialistas, entre ellos las "rutas con mayor circulación del virus" y la historia de la evolución del contagio en estas rutas.
 <br>
 
+**Licencia de uso** <br>
+El software está disponible para la comunidad internacional bajo la modalidad [MIT License](https://github.com/imagine-apps/COVID-19/blob/master/LICENSE.txt). <br>
+
+
 **Partidarios** <br>
 Las siguientes organizaciones y empresas apoyan la iniciativa: <br>
 
-Colaboran con asesoramiento técnico sobre los protocolos de salud recomendados. <br>
-  - **Hospital Albert Eisntein** (contacto en curso)
-  - **Comité de seguimiento técnico de COVID-19 en el Ministerio de Salud** (contacto en curso) <br>
-  - **Comisión de seguimiento técnico COVID-19 en el Gobierno del Estado de São Paulo** (contacto en curso) <br>
+  - Colaboran con asesoramiento técnico sobre los protocolos de salud recomendados. <br>
+    - **Hospital Albert Eisntein, São Paulo, Brazil.** (contacto en curso)
+    - **Comité de seguimiento técnico de COVID-19 en el Ministerio de Salud.** (contacto en curso) <br>
+    - **Comisión de seguimiento técnico COVID-19 en el Gobierno del Estado de São Paulo.** (contacto en curso) <br>
 
-Colaboran con infraestructura y asistencia técnica en el desarrollo abierto a la comunidad de desarrolladores.
-  - **RedHat-IBM** (contacto en progreso) <br>
-  - **AWS-Amazon** (contacto en progreso) <br>
+  - Colaboran con infraestructura y asistencia técnica en el desarrollo abierto a la comunidad de desarrolladores.
+    - **RedHat-IBM** (contacto en progreso)
+    - **AWS-Amazon** (contacto en progreso) <br>
 
-Colaborar para dar a conocer la iniciativa <br>
-  - **Vehículo de comunicación 1** <br>
-
-**Licencia de uso** <br>
-El software está disponible para la comunidad internacional bajo la modalidad **creative commons** en [github.com/imagine-apps/COVID-19▪(https://imagine-apps.github.io/COVID-19/).
+  - Colaborar para dar a conocer la iniciativa <br>
+    - **Vehículo de comunicación 1** <br>
 
 <p align="center"><a href="#start">volver</a></p>
 
@@ -152,26 +153,23 @@ Ao longo da evolução da epidemia, o usuário será convidado a atualizar essas
 O software traça uma série de mapas de calor e gráficos orientativos para leigos e especialistas, entre eles as "rotas de maior circulação do vírus" e o histórico da evolução do contágio nestas rotas. 
 <br>
 
+**Licença de uso**  <br>
+O software está disponível à comunidade internacional sob a modalidade [MIT License](https://github.com/imagine-apps/COVID-19/blob/master/LICENSE.txt). <br>
+
 **Apoiadores**  <br>
 As seguintes organizações e empresas apoiam a iniciativa: <br>
+  - Colaboram com assessoria técnica nos protocolos de saúde recomendados. <br>
+    - **Hospital Albert Eisntein** (contato em andamento) 
+    - **Comissão técnica de acompanhamento do COVID-19 no Ministério da Saúde** (contato em andamento) <br>
+    - **Comissão técnica de acompanhamento do COVID-19 no Governo do Estado de São Paulo** (contato em andamento) <br>
 
-Colaboram com assessoria técnica nos protocolos de saúde recomendados. <br>
-  - **Hospital Albert Eisntein** (contato em andamento) 
-  - **Comissão técnica de acompanhamento do COVID-19 no Ministério da Saúde** (contato em andamento) <br>
-  - **Comissão técnica de acompanhamento do COVID-19 no Governo do Estado de São Paulo** (contato em andamento) <br>
+  - Colaboram com infraestrutura e assessoria técnica no desenvolvimento aberto à comunidade de desenvolvedores. <br>
+    - **RedHat-IBM** (contato em andamento) <br>
+    - **AWS-Amazon** (contato em andamento) <br>
 
-Colaboram com infraestrutura e assessoria técnica no desenvolvimento aberto à comunidade de desenvolvedores. <br>
-  - **RedHat-IBM** (contato em andamento) <br>
-  - **AWS-Amazon** (contato em andamento) <br>
+  - Colaboram com a divulgação da iniciativa <br>
+    - **Veículo de comunicação 1** <br>
 
-Colaboram com a divulgação da iniciativa <br>
-  - **Veículo de comunicação 1** <br>
-<br>
-
-**Licença de uso**  <br>
-O software está disponível à comunidade internacional sob a modalidade **creative commons** em [github.com/imagine-apps/COVID-19](https://imagine-apps.github.io/COVID-19/). <br>
-
-<br> 
 <p align="center"><a href="#start">voltar</a></p>
 
 ##
@@ -184,6 +182,7 @@ O software está disponível à comunidade internacional sob a modalidade **crea
 ### COVID-19 CollaborativeTracker (Chinese)
 *Ferramenta colaborativa para mapeamento da transmissão do COVID-19 em locais públicos.* 
 <br>
+
 
 <p align="center"><a href="#start">back</a></p>
 
