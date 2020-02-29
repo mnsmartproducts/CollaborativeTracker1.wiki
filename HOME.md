@@ -72,11 +72,11 @@ The following organizations and companies support the initiative:<br>
 *Herramienta de colaboración para mapear la transmisión de COVID-19 en rutas públicas.*
 <br>
 
-**¿Qué es?** <br>
+**Qué es** <br>
 **Aplicación de software de código abierto** que mapea el potencial de transmisión de COVID-19 en las rutas de transporte público. <br>
 
 **Cómo** <br>
-A lo largo de la evolución de la epidemia, el software recopila información de usuarios colaboradores y muestra mapas en tiempo real del ** estado actual ** y del ** historial de evolución ** de la transmisión humana del virus COVID-19 en el transporte público de una ciudad. <br>
+A lo largo de la evolución de la epidemia, el software recopila información de usuarios colaboradores y muestra mapas en tiempo real del **estado actual** y del **historial de evolución** de la transmisión humana del virus COVID-19 en el transporte público de una ciudad. <br>
 
 **Por qué** <br>
 Con el mapeo de los principales ejes de transmisión potenciales del virus:
