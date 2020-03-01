@@ -48,11 +48,11 @@ Texto, texto, texto
 <br>
 
 ### DESENVOLVIMENTO 
-Organização das etapas de desenvolvimento da aplicação **COVID-19 CollaborativeTracker**. <br>
+*Detalhamento das etapas de desenvolvimento da aplicação **COVID-19 CollaborativeTracker**.* <br>
 <br>
 
 **Processo de desenvolvimento** <br>
-Processo de desenvolvimento da aplicação está dividido em blocos, de acordo com a etapa e com o *skill* requerido do profissional de TI para executar as tarefas solicitadas. 
+O processo de desenvolvimento da aplicação **COVID-19 CollaborativeTracker** está dividido em **etapas**, de acordo com o *skill* requerido do profissional de TI para executar as **tarefas** requeridas em cada uma delas.  
 
 **Análise de requisitos** <br>
 As tarefas de análise dos **requisitos funcionais** e **não funcionais** da aplicação são propostas e acompanhadas no dashboard kanban **Requirement Analysis**. <br>
@@ -64,13 +64,13 @@ As tarefas de planejamento da **arquitetura de software e de dados** da aplicaç
 As tarefas de planejamento da **experiência do usuário** e do **desenho das telas** da aplicação são propostas e acompanhadas no dashboard kanban **UX & Design Pipeline**. <br>
 
 **Desenvolvimento do código e releases (DevOps)** <br>
-As tarefas de desenvolvimento de código, *quality assurence" e *deploy* para o servidor de aplicações são propostas e acompanhadas no dashboard kanban **DevOps Pipeline**. <br>
+As tarefas de desenvolvimento de **código**, **garantia da qualidade** e **carga** para o servidor de aplicações (*deploy*) são propostas e acompanhadas no dashboard kanban **DevOps Pipeline**. <br>
 
 **Tratamento de bugs** <br>
 As tarefas de tratamento e correção de bugs relatados são lançadas e acompanhadas no dashboard kanban **Bug Triage**. <br>
 
 **Github Projects** <br>
-O kanban das tarefas de cada bloco de desenvolvimento é acompanhado em um dos cinco **Github Projects** conforme abaixo:
+As tarefas de cada etapa de desenvolvimento são acompanhados nos quadros kanban de cinco **Github Projects**, conforme abaixo:
 - Requirement Analysis 
 - Architecture Pipeline
 - UX & Design Pipeline 
