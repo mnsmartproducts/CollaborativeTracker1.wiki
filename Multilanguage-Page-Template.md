@@ -4,11 +4,11 @@
 Text, text, text. <br>
 
 <p>
-    <a href="#start">Spanish</a>
+    <a href="#spanish">Spanish</a>
     ·
-    <a href="#start">Portuguese</a>
+    <a href="#portuguese">Portuguese</a>
     ·
-    <a href="#start">Chinese (Simplified)</a>
+    <a href="#chinese">Chinese (Simplified)</a>
 </p>
 
 <br>
