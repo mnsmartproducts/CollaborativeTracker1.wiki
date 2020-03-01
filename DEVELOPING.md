@@ -78,7 +78,7 @@ O kanban das tarefas de cada bloco de desenvolvimento é acompanhado em um dos c
 - Bug Triage 
 
 <p align="center">
-  <a href="Logo"> 
+  <a href="https://github.com/imagine-apps/COVID-19/projects"> 
     <img src="https://github.com/imagine-apps/COVID-19/blob/master/docs/img/wiki/covid19_projects1.png" alt="Logo">
   </a>
 </p>
