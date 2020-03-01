@@ -128,17 +128,17 @@ Las siguientes organizaciones y empresas apoyan la iniciativa: <br>
 <br>
 
 **O que é** <br>
-Aplicação de **software de código aberto** que mapeia o potencial de transmissão do COVID-19 nos trajetos de transportes públicos. <br>
+Aplicação de **software de código aberto** que mapeia o potencial de transmissão do COVID-19 nos trajetos de transportes públicos. <br><br>
 
 **Como**  <br>
-Ao longo da evolução da epidemia, o software colhe informações dos usuários-colaboradores e exibe mapas em tempo real do **status atual** e do **histórico de evolução** da transmissão entre humanos do vírus COVID-19 nos transportes públicos de uma localidade. <br> 
+Ao longo da evolução da epidemia, o software colhe informações dos usuários-colaboradores e exibe mapas em tempo real do **status atual** e do **histórico de evolução** da transmissão entre humanos do vírus COVID-19 nos transportes públicos de uma localidade. <br> <br>
 
 **Para que** <br>
 Com o mapeamento dos principais eixos de transmissão potencial do vírus: 
   - **Usuários da aplicação** podem traçar trajetos alternativos de transporte público para evitar temporariamente a circulação nas rotas de maior potencial de transmissão.
   - **Empresas** podem planejar rotinas de trabalho remoto para colaboradores que transitam pelas rotas de maior potencial de transmissão. 
   - **Empresas de transporte** podem investir na proteção de funcionários que trabalham nas rotas de maior potencial de transmissão para reduzir os impactos econômicos na operação da frotas.
-  - **Autoridades sanitárias** podem acessar dados para planejar com mais eficiência suas campanhas de conscientização sobre os cuidados para evitar a transmissão e para reduzir os impactos negativos da doença. <br>
+  - **Autoridades sanitárias** podem acessar dados para planejar com mais eficiência suas campanhas de conscientização sobre os cuidados para evitar a transmissão e para reduzir os impactos negativos da doença. <br><br>
 
 **Como funciona**  <br>
 O usuário não precisa se identificar. Ele só precisa compartilhar os **locais de entrada e saída** na malha de transporte público que utiliza e estimar **com que frequência** circula por esse trajeto. <br>
@@ -148,29 +148,29 @@ O usuário precisa informar ainda se está "sem sintomas", se "sente os sintomas
 Ao longo da evolução da epidemia, o usuário será convidado a atualizar essas informações **com um clique**, cada vez que receber uma notificação no telefone. <br>
 
 **Mapas e gráficos**  <br>
-O software traça uma série de mapas de calor e gráficos orientativos para leigos e especialistas, entre eles as "rotas de maior circulação do vírus" e o histórico da evolução do contágio nestas rotas. 
-<br>
+O software traça uma série de mapas de calor e gráficos orientativos para leigos e especialistas, entre eles as "rotas de maior circulação do vírus" e o histórico da evolução do contágio nestas rotas. <br><br>
 
 **Apoiadores**  <br>
 As seguintes comunidades e organizações apoiam a iniciativa: <br>
   - O código fonte do **COVID-19 CollaborativeTracker** está disponível na plataforma colaborativa [Github](https://github.com/imagine-apps/COVID-19) para livre utilização e contribuição da **comunidade de desenvolvedores de software aberto**. <br>
 
-  - Colaboram com assessoria técnica nos protocolos internacionais de saúde. <br>
+  - Colaboram com assessoria técnica nos protocolos internacionais de saúde: <br>
     - **Hospital Albert Eisntein** (contato em andamento) 
     - **Comissão técnica de acompanhamento do COVID-19 no Ministério da Saúde** (contato em andamento) <br>
     - **Comissão técnica de acompanhamento do COVID-19 no Governo do Estado de São Paulo** (contato em andamento) <br>
 
-  - Colaboram com infraestrutura e ferramentas para a comunidade de desenvolvedores de software aberto. <br>
+  - Colaboram com infraestrutura e ferramentas para a comunidade de desenvolvedores de software aberto: <br>
     - **Github (Microsoft)** <br>
     - **RedHat (IBM)** (contato em andamento) <br>
     - **AWS (Amazon)** (contato em andamento) <br>
 
-  - Diversos veículos de comunicação colaboram ainda com a divulgação da iniciativa. <br>
+  - Diversos veículos de comunicação colaboram ainda com a divulgação da iniciativa. <br><br>
 
 **App mobile**  <br>
 O projeto de desenvolvimento do software é coordenado segundo a "organização Github" **ImagineApps** que disponibiliza gratuitamente a versão estável mais recente nas *app stores* das plataformas Android e iOS.
 
-O cronograma de lançamento de novas versões pode ser acompanhado na página web do projeto em [https://imagine-apps.github.io/COVID-19](https://imagine-apps.github.io/COVID-19/#portuguese).
+O cronograma de lançamento de novas versões pode ser acompanhado na página web do projeto em [https://imagine-apps.github.io/COVID-19](https://imagine-apps.github.io/COVID-19/#portuguese). <br>
+
 <br>
 
 <p align="center"><a href="#start">voltar</a></p>
