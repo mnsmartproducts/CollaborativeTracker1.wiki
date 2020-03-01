@@ -13,7 +13,7 @@
 <br>
 
 **Development process** <br>
-The **COVID-19 CollaborativeTracker** application development process is divided into **stages**, according to the *skill* required of the IT professional to perform the **tasks** required in each of them.
+The **COVID-19 CollaborativeTracker** development process is divided into **stages**, according to the *skill* required of the IT professional to perform the **tasks** required in each of them.
 
 **Requirements analysis** <br>
 The analysis tasks for the **functional requirements** and **non-functional** of the application are proposed and monitored on the **Requirement Analysis** kanban dashboard. <br>
