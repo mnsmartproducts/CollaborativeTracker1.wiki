@@ -1,8 +1,5 @@
 <a name="start"></a>
 
-### ENGLISH TITLE 1
-Text, text, text. <br>
-
 <p> See versions of this text in:
     <a href="#spanish">Spanish</a>
     ·
@@ -11,6 +8,8 @@ Text, text, text. <br>
     <a href="#chinese">Chinese</a>
 </p>
 
+### ENGLISH TITLE 1
+Text, text, text. <br>
 <br>
 
 **Title 2** <br>
