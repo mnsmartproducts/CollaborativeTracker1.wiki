@@ -37,6 +37,7 @@ The tasks of each development stage are followed in the kanban tables of five **
 - UX & Design Pipeline 
 - DevOps Pipeline 
 - Bug Triage 
+<br>
 
 <p align="center">
   <a href="https://github.com/imagine-apps/COVID-19/projects"> 
@@ -103,6 +104,7 @@ As tarefas de cada etapa de desenvolvimento são acompanhados nos quadros kanban
 - UX & Design Pipeline 
 - DevOps Pipeline 
 - Bug Triage 
+<br>
 
 <p align="center">
   <a href="https://github.com/imagine-apps/COVID-19/projects"> 
