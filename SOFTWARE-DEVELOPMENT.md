@@ -18,10 +18,10 @@ The **COVID-19 CollaborativeTracker** development process is divided into **stag
 **Requirements analysis** <br>
 The analysis tasks for the **functional** and **non-functional requirements** of the application are proposed and monitored on the **Requirement Analysis** kanban dashboard. <br>
 
-**Architecture development** <br>
+**Architecture** <br>
 The planning tasks for the application's **software and data architecture** are proposed and tracked on the **Architecture Pipeline** kanban dashboard. <br>
 
-**UX development and design** <br>
+**UX and design** <br>
 The planning tasks for the **user experience** and **screen design** of the application are proposed and monitored on the **UX & Design Pipeline** Kanban dashboard. <br>
 
 **Code development and releases (DevOps)** <br>
