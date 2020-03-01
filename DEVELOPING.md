@@ -13,11 +13,32 @@ Text, text, text. <br>
 
 <br>
 
-**Title 2** <br>
-Text, text, text
-- Bullet
-
+### DEVELOPMENT
+* Details of the development stages of the application ** COVID-19 CollaborativeTracker **. * <br>
 <br>
+
+** Development process ** <br>
+The ** COVID-19 CollaborativeTracker ** application development process is divided into ** stages **, according to the * skill * required of the IT professional to perform the ** tasks ** required in each of them.
+
+** Requirements analysis ** <br>
+The analysis tasks for the ** functional requirements ** and ** non-functional ** of the application are proposed and monitored on the kanban ** Requirement Analysis ** dashboard. <br>
+
+** Architecture development ** <br>
+The planning tasks for the application's ** software and data architecture ** are proposed and tracked on the kanban ** Architecture Pipeline ** dashboard. <br>
+
+** UX development and design ** <br>
+The planning tasks for the ** user experience ** and ** screen design ** of the application are proposed and monitored on the Kanban dashboard ** UX & Design Pipeline **. <br>
+
+** Code development and releases (DevOps) ** <br>
+The ** code **, ** quality assurance ** and ** load ** development tasks for the application server (* deploy *) are proposed and monitored on the kanban ** DevOps Pipeline ** dashboard. <br>
+
+** Bug handling ** <br>
+The reported bug handling and correction tasks are launched and tracked on the kanban ** Bug Triage ** dashboard. <br>
+
+** Github Projects ** <br>
+The tasks of each development stage are followed in the kanban tables of five ** Github Projects **, as shown below:
+<br>
+
 <p align="center"><a href="#start">back</a></p>
 
 ## 
@@ -35,8 +56,8 @@ Siéntase libre de contribuir a la traducción de esta página al español. <br>
 **Título Español 2** <br>
 Texto, texto, texto
 - Artículo
-
 <br>
+
 <p align="center"><a href="#start">volver</a></p>
 
 ## 
@@ -82,9 +103,8 @@ As tarefas de cada etapa de desenvolvimento são acompanhados nos quadros kanban
     <img src="https://github.com/imagine-apps/COVID-19/blob/master/docs/img/wiki/covid19_projects1.png" alt="Logo">
   </a>
 </p>
-
-
 <br>
+
 <p align="center"><a href="#start">voltar</a></p>
 
 ## 
@@ -102,8 +122,8 @@ As tarefas de cada etapa de desenvolvimento são acompanhados nos quadros kanban
 **中文标题2** <br>
 文字, 文字, 文字:
 - 物品
-
 <br>
+
 <p align="center"><a href="#start">回来</a></p>
 
 ## 
