@@ -3,12 +3,12 @@
 ### ENGLISH TITLE 1
 Text, text, text. <br>
 
-<p> See versions in:
+<p> See versions of this text in:
     <a href="#spanish">Spanish</a>
     ·
     <a href="#portuguese">Portuguese</a>
     ·
-    <a href="#chinese">Chinese (Simplified)</a>
+    <a href="#chinese">Chinese</a>
 </p>
 
 <br>
