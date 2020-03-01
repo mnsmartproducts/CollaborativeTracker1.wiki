@@ -1,7 +1,7 @@
 <a name="start"></a>
 
-### TITLE 1
-*Collaborative tool to map COVID-19's transmission on public routes.*<br>
+### ENGLISH TITLE 1
+Text, text, text. <br>
 
 <p>
     <a href="#start">Spanish</a>
@@ -27,7 +27,12 @@ Text, text, text
 
 <a name="spanish"></a> 
 <br>
-**Title 2** <br>
+
+### TÍTULO ESPAÑOL 1
+Text, text, text. <br>
+<br>
+
+**Título Español 2** <br>
 Text, text, text
 - Bullet
 
@@ -41,7 +46,12 @@ Text, text, text
 
 <a name="portuguese"></a> 
 <br>
-**Title 2** <br>
+
+### TÍTULO PORTUGUÊS 1
+Text, text, text. <br>
+<br>
+
+**Título Português 2** <br>
 Text, text, text
 - Bullet
 
@@ -55,12 +65,17 @@ Text, text, text
 
 <a name="chinese"></a> 
 <br>
-**Title 2** <br>
+
+### 中国标题1
+Text, text, text. <br>
+<br>
+
+**中文标题2** <br>
 Text, text, text
 - Bullet
 
 <br>
-<p align="center"><a href="#start">back</a></p>
+<p align="center"><a href="#start">回来</a></p>
 
 ## 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
