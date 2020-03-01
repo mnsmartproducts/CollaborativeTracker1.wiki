@@ -16,19 +16,19 @@
 The **COVID-19 CollaborativeTracker** application development process is divided into **stages**, according to the *skill* required of the IT professional to perform the **tasks** required in each of them.
 
 **Requirements analysis** <br>
-The analysis tasks for the **functional requirements** and **non-functional** of the application are proposed and monitored on the kanban **Requirement Analysis** dashboard. <br>
+The analysis tasks for the **functional requirements** and **non-functional** of the application are proposed and monitored on the **Requirement Analysis** kanban dashboard. <br>
 
 **Architecture development** <br>
-The planning tasks for the application's **software and data architecture** are proposed and tracked on the kanban **Architecture Pipeline** dashboard. <br>
+The planning tasks for the application's **software and data architecture** are proposed and tracked on the **Architecture Pipeline** kanban dashboard. <br>
 
 **UX development and design** <br>
-The planning tasks for the **user experience** and **screen design** of the application are proposed and monitored on the Kanban dashboard **UX & Design Pipeline**. <br>
+The planning tasks for the **user experience** and **screen design** of the application are proposed and monitored on the **UX & Design Pipeline** Kanban dashboard. <br>
 
 **Code development and releases (DevOps)** <br>
-The **code**, **quality assurance** and **load** development tasks for the application server (*deploy*) are proposed and monitored on the kanban **DevOps Pipeline** dashboard. <br>
+The **code**, **quality assurance** and **load** development tasks for the application server (*deploy*) are proposed and monitored on the **DevOps Pipeline** kanban dashboard. <br>
 
 **Bug handling** <br>
-The reported bug handling and correction tasks are launched and tracked on the kanban **Bug Triage** dashboard. <br>
+The reported bug handling and correction tasks are launched and tracked on the **Bug Triage** kanban dashboard. <br>
 
 **Github Projects** <br>
 The tasks of each development stage are followed in the kanban tables of five **Github Projects**, as shown below:
