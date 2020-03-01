@@ -13,12 +13,23 @@
 
 <br>
 
-**What is?** <br>
-**Open-source software** application that maps the transmission potential of COVID-19 on public transport routes. <br>
+**Processo de desenvolvimento** <br>
+O processo está dividido em três pipeline de desenvolvimento:
+- Architecture Pipeline
+- UX & Design Pipeline
+- DevOps Pipeline 
 
-**How** <br>
-Throughout the evolution of the epidemic, the software collects information from collaborating users and displays real-time maps of **current status** and **evolution history** of human transmission of the COVID-19 virus on public transport of a city. <br>
+**Análise de requisitos** <br>
+A análise dos requisitos funcionais e não funcionais ... <br>
 
-**Why** <br>
-With the mapping of the main potential transmission axes of the virus:
+**Github Projects** <br>
+São cinco Github Projects:
+- Architecture Pipeline
+- UX & Design Pipeline
+- DevOps Pipeline 
+- Bug Triage
+- Requirement Analysis
+
+
+ conforme mapping of the main potential transmission axes of the virus:
   - **Users of the application** can trace alternative routes of public transport to temporarily avoid circulation on the routes with the greatest potential for transmission.
