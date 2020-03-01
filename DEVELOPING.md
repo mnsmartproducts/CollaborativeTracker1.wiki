@@ -79,7 +79,7 @@ O kanban das tarefas de cada bloco de desenvolvimento é acompanhado em um dos c
 
 <p align="center">
   <a href="Logo"> 
-    <img src="/docs/img/wiki/covid19_projects1.png" alt="Logo">
+    <img src="https://github.com/imagine-apps/COVID-19/blob/master/docs/img/wiki/covid19_projects1.png" alt="Logo">
   </a>
 </p>
 
