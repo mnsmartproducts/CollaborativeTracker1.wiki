@@ -75,7 +75,7 @@ Texto, texto, texto
 <a name="portuguese"></a> 
 <br>
 
-### DESENVOLVIMENTO 
+### PROCESSO DE DESENVOLVIMENTO DO SOFTWARE 
 *Detalhamento das etapas de desenvolvimento da aplicação **COVID-19 CollaborativeTracker**.* <br>
 <br>
 
