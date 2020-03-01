@@ -31,7 +31,7 @@ The tasks of **coding**, **quality assurance** and **loading** to application se
 The reported bug handling and correction tasks are launched and tracked on the **Bug Triage** kanban dashboard. <br>
 
 **Github Projects** <br>
-The tasks of each development stage are followed in the kanban tables of five **Github Projects**, as shown below:
+The tasks of each development stage would be followed in the kanban tables of five **Github Projects**, as shown below:
 - Requirement Analysis 
 - Architecture Pipeline
 - UX & Design Pipeline 
