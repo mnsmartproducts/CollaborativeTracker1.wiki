@@ -1,34 +1,21 @@
 <a name="start"></a>
 
-### COVID-19 CollaborativeTracker
-*Collaborative tool to map COVID-19's transmission on public routes.*<br>
+### ENGLISH TITLE 1
+Text, text, text. <br>
 
-<p>
-    <a href="#start">Spanish</a>
+<p> 
+    <a href="#spanish">Spanish</a>
     ·
-    <a href="#start">Portuguese</a>
+    <a href="#portuguese">Portuguese</a>
     ·
-    <a href="#start">Chinese (Simplified)</a>
+    <a href="#chinese">Chinese</a>
 </p>
 
 <br>
 
-**Processo de desenvolvimento** <br>
-O processo está dividido em três pipeline de desenvolvimento:
-- Architecture Pipeline
-- UX & Design Pipeline
-- DevOps Pipeline 
-
-**Análise de requisitos** <br>
-A análise dos requisitos funcionais e não funcionais ... <br>
-
-**Github Projects** <br>
-São cinco Github Projects:
-- Architecture Pipeline
-- UX & Design Pipeline
-- DevOps Pipeline 
-- Bug Triage
-- Requirement Analysis
+**Title 2** <br>
+Text, text, text
+- Bullet
 
 <br>
 <p align="center"><a href="#start">back</a></p>
@@ -37,12 +24,83 @@ São cinco Github Projects:
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
+
 <a name="spanish"></a> 
 <br>
 
-### COVID-19 CollaborativeTracker (Rastreador colaborativo)
-*Herramienta de colaboración para mapear la transmisión de COVID-19 en rutas públicas.*
+### TÍTULO ESPAÑOL 1
+Siéntase libre de contribuir a la traducción de esta página al español. <br>
 <br>
 
-**Qué es** <br>
-**Apl
+**Título Español 2** <br>
+Texto, texto, texto
+- Artículo
+
+<br>
+<p align="center"><a href="#start">volver</a></p>
+
+## 
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+<a name="portuguese"></a> 
+<br>
+
+### DESENVOLVIMENTO 
+Organização das etapas de desenvolvimento da aplicação **COVID-19 CollaborativeTracker**. <br>
+<br>
+
+**Processo de desenvolvimento** <br>
+Processo de desenvolvimento da aplicação está dividido em blocos, de acordo com a etapa e com o *skill* requerido do profissional de TI para executar as tarefas solicitadas. 
+
+**Análise de requisitos** <br>
+As tarefas de análise dos **requisitos funcionais** e **não funcionais** da aplicação são propostas e acompanhadas no dashboard kanban **Requirement Analysis**. <br>
+
+**Desenvolvimento da arquitetura** <br>
+As tarefas de planejamento da **arquitetura de software e de dados** da aplicação são propostas e acompanhadas no dashboard kanban **Architecture Pipeline**. <br>
+
+**Desenvolvimento da UX e design** <br>
+As tarefas de planejamento da **experiência do usuário** e do **desenho das telas** da aplicação são propostas e acompanhadas no dashboard kanban **UX & Design Pipeline**. <br>
+
+**Desenvolvimento do código e releases (DevOps)** <br>
+As tarefas de desenvolvimento de código, *quality assurence" e *deploy* para o servidor de aplicações são propostas e acompanhadas no dashboard kanban **DevOps Pipeline**. <br>
+
+**Tratamento de bugs** <br>
+As tarefas de tratamento e correção de bugs relatados são lançadas e acompanhadas no dashboard kanban **Bug Triage**. <br>
+
+**Github Projects** <br>
+O kanban das tarefas de cada bloco de desenvolvimento é acompanhado em um dos cinco **Github Projects** conforme abaixo:
+- Requirement Analysis 
+- Architecture Pipeline
+- UX & Design Pipeline 
+- DevOps Pipeline 
+- Bug Triage 
+
+
+
+<br>
+<p align="center"><a href="#start">voltar</a></p>
+
+## 
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+<a name="chinese"></a> 
+<br>
+
+### 中国标题1
+请随时为将此页面翻译成中文（简体）做出贡献。<br>
+<br>
+
+**中文标题2** <br>
+文字, 文字, 文字:
+- 物品
+
+<br>
+<p align="center"><a href="#start">回来</a></p>
+
+## 
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
