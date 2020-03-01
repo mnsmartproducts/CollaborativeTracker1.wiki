@@ -29,12 +29,12 @@ Text, text, text
 <br>
 
 ### TÍTULO ESPAÑOL 1
-Text, text, text. <br>
+Siéntase libre de contribuir a la traducción de esta página al español. <br>
 <br>
 
 **Título Español 2** <br>
-Text, text, text
-- Bullet
+Texto, texto, texto
+- Artículo
 
 <br>
 <p align="center"><a href="#start">volver</a></p>
@@ -48,12 +48,12 @@ Text, text, text
 <br>
 
 ### TÍTULO PORTUGUÊS 1
-Text, text, text. <br>
+Sinta-se à vontade para contribuir para a tradução desta página para o português. <br>
 <br>
 
 **Título Português 2** <br>
-Text, text, text
-- Bullet
+Texto, texto, texto
+- Item
 
 <br>
 <p align="center"><a href="#start">voltar</a></p>
@@ -67,12 +67,12 @@ Text, text, text
 <br>
 
 ### 中国标题1
-Text, text, text. <br>
+请随时为将此页面翻译成中文（简体）做出贡献。<br>
 <br>
 
 **中文标题2** <br>
-Text, text, text
-- Bullet
+文字, 文字, 文字:
+- 物品
 
 <br>
 <p align="center"><a href="#start">回来</a></p>
