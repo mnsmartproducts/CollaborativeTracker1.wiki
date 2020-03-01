@@ -25,7 +25,7 @@ The planning tasks for the application's **software and data architecture** are 
 The planning tasks for the **user experience** and **screen design** of the application are proposed and monitored on the **UX & Design Pipeline** Kanban dashboard. <br>
 
 **Code development and releases (DevOps)** <br>
-The **code**, **quality assurance** and **load** development tasks for the application server (*deploy*) are proposed and monitored on the **DevOps Pipeline** kanban dashboard. <br>
+The tasks of **coding**, **quality assurance** and **loading** to application server (*deploy*) are proposed and monitored on the **DevOps Pipeline** kanban dashboard. <br>
 
 **Bug handling** <br>
 The reported bug handling and correction tasks are launched and tracked on the **Bug Triage** kanban dashboard. <br>
