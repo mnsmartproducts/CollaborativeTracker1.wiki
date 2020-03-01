@@ -28,11 +28,11 @@ With the mapping of the main potential transmission axes of the virus:
   - **Health authorities** can access data to more efficiently plan their care awareness campaigns to prevent transmission and to reduce the negative impacts of the disease. <br>
 
 **How it works** <br>
-The user does not need to identify himself. He just needs to share the ** places of entry and exit ** in the public transport network he uses and estimate ** how often ** he travels along this route. <br>
+The user does not need to identify himself. He just needs to share the **places of entry and exit** in the public transport network he uses and estimate **how often** he travels along this route. <br>
 
 The user still needs to inform if he is "without symptoms", if he "feels the symptoms, but has not confirmed the contamination" or if it is a "confirmed case of contamination". <br>
 
-Over the course of the epidemic, the user will be asked to update this information ** with one click **, each time they receive a notification on the phone. <br>
+Over the course of the epidemic, the user will be asked to update this information **with one click**, each time they receive a notification on the phone. <br>
 
 **Maps and graphics** <br>
 The software draws a series of "**heat maps**" and graphical guidelines for laypeople and specialists, among them the "routes with the greatest circulation of the virus" and the history of the evolution of contagion on these routes.
@@ -55,7 +55,7 @@ The following communities and organizations support the initiative: <br>
   - Several communication vehicles also collaborate with the dissemination of the initiative. <br> <br>
 
 **Mobile app** <br>
-The software development project is coordinated according to the "Github organization" ** ImagineApps ** which makes the latest stable version available for free on the * app stores * of Android and iOS platforms.
+The software development project is coordinated according to the "Github organization" **ImagineApps** which makes the latest stable version available for free on the * app stores * of Android and iOS platforms.
 
 The release schedule for new versions can be followed on the project's web page at [https://imagine-apps.github.io/COVID-19](https://imagine-apps.github.io/COVID-19/#start). <br><br>
 
@@ -102,7 +102,7 @@ El software dibuja una serie de mapas de calor y pautas gráficas para laicos y 
 
 **Colaboradores** <br>
 Las siguientes comunidades y organizaciones apoyan la iniciativa: <br>
-  - El código fuente de *** COVID-19 CollaborativeTracker *** está disponible en la plataforma [Github] (https://github.com/imagine-apps/COVID-19) para uso gratuito y contribución de la comunidad de desarrolladores ** software abierto **. <br>
+  - El código fuente de ***COVID-19 CollaborativeTracker*** está disponible en la plataforma [Github](https://github.com/imagine-apps/COVID-19) para uso gratuito y contribución de la comunidad de desarrolladores **software abierto**. <br>
 
   - Colaborar con asesoramiento técnico sobre protocolos sanitarios internacionales: <br>
     - **Hospital Albert Eisntein, São Paulo, Brazil.** (contacto en curso)
