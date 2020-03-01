@@ -2,7 +2,7 @@
 <br>
 
 ### COVID-19 CollaborativeTracker
-#### A collaborative tool to map COVID-19's transmission on public routes.
+**A collaborative tool to map COVID-19's transmission on public routes.**
 ***
 
 <p>
@@ -76,7 +76,7 @@ The release schedule for new versions can be followed on the project's web page 
 <br>
 
 ### COVID-19 CollaborativeTracker (COVID-19 Rastreador Colaborativo)
-#### Herramienta de colaboración para mapear la transmisión de COVID-19 en rutas públicas. 
+Herramienta de colaboración para mapear la transmisión de COVID-19 en rutas públicas. 
 ***
 
 <p>
@@ -87,6 +87,7 @@ The release schedule for new versions can be followed on the project's web page 
     <a href="#portuguese">Portuguese</a>
     ·
     <a href="#chinese">Chinese</a>
+</p>
 
 <br>
 
@@ -160,6 +161,7 @@ Ferramenta colaborativa para mapeamento da transmissão do vírus COVID-19 em lo
     <a href="#portuguese">Portuguese</a>
     ·
     <a href="#chinese">Chinese</a>
+</p>
 
 <br>
 
@@ -231,6 +233,7 @@ O cronograma de lançamento de novas versões pode ser acompanhado na página we
     <a href="#portuguese">Portuguese</a>
     ·
     <a href="#chinese">Chinese</a>
+</p>
 
 <br>
 
