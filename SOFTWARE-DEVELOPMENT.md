@@ -1,6 +1,6 @@
 <a name="start"></a>
 
-### DEVELOPMENT
+### SOFTWARE DEVELOPMENT PROCESS
 *Details of the development stages of the application **COVID-19 CollaborativeTracker**.* <br>
 
 <p> 
