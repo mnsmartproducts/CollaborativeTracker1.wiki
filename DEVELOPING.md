@@ -32,6 +32,17 @@ The reported bug handling and correction tasks are launched and tracked on the *
 
 **Github Projects** <br>
 The tasks of each development stage are followed in the kanban tables of five **Github Projects**, as shown below:
+- Requirement Analysis 
+- Architecture Pipeline
+- UX & Design Pipeline 
+- DevOps Pipeline 
+- Bug Triage 
+
+<p align="center">
+  <a href="https://github.com/imagine-apps/COVID-19/projects"> 
+    <img src="https://github.com/imagine-apps/COVID-19/blob/master/docs/img/wiki/covid19_projects1.png" alt="Logo">
+  </a>
+</p>
 <br>
 
 <p align="center"><a href="#start">back</a></p>
