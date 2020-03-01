@@ -16,7 +16,7 @@
 The **COVID-19 CollaborativeTracker** development process is divided into **stages**, according to the *skill* required of the IT professional to perform the **tasks** required in each of them.
 
 **Requirements analysis** <br>
-The analysis tasks for the **functional requirements** and **non-functional** of the application are proposed and monitored on the **Requirement Analysis** kanban dashboard. <br>
+The analysis tasks for the **functional** and **non-functional requirements** of the application are proposed and monitored on the **Requirement Analysis** kanban dashboard. <br>
 
 **Architecture development** <br>
 The planning tasks for the application's **software and data architecture** are proposed and tracked on the **Architecture Pipeline** kanban dashboard. <br>
