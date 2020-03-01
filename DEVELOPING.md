@@ -77,6 +77,11 @@ O kanban das tarefas de cada bloco de desenvolvimento é acompanhado em um dos c
 - DevOps Pipeline 
 - Bug Triage 
 
+<p align="center">
+  <a href="Logo"> 
+    <img src="/docs/img/wiki/covid19_projects1.png" alt="Logo">
+  </a>
+</p>
 
 
 <br>
