@@ -30,6 +30,19 @@ São cinco Github Projects:
 - Bug Triage
 - Requirement Analysis
 
+<br>
+<p align="center"><a href="#start">back</a></p>
 
- conforme mapping of the main potential transmission axes of the virus:
-  - **Users of the application** can trace alternative routes of public transport to temporarily avoid circulation on the routes with the greatest potential for transmission.
+## 
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+<a name="spanish"></a> 
+<br>
+
+### COVID-19 CollaborativeTracker (Rastreador colaborativo)
+*Herramienta de colaboración para mapear la transmisión de COVID-19 en rutas públicas.*
+<br>
+
+**Qué es** <br>
+**Apl
