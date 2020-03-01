@@ -1,8 +1,15 @@
 <a name="start"></a>
+<br>
 
 ### COVID-19 CollaborativeTracker
-Collaborative tool to map COVID-19's transmission on public routes. 
-## <br>
+Collaborative tool to map COVID-19's transmission on public routes. <br><br>
+
+<hr size="1">
+
+<hr style="height:3px;border-width:0;color:gray;background-color:gray"> ​
+<hr style="height:1px;border-width:0;color:gray;background-color:gray"> ​
+<hr noshade="noshade">
+
 
 <p>
     <a href="#spanish">Spanish</a>
@@ -72,7 +79,7 @@ The release schedule for new versions can be followed on the project's web page 
 <a name="spanish"></a> 
 <br>
 
-### COVID-19 CollaborativeTracker (COVI-19 Rastreador Colaborativo)
+### COVID-19 CollaborativeTracker (COVID-19 Rastreador Colaborativo)
 Herramienta de colaboración para mapear la transmisión de COVID-19 en rutas públicas. 
 ## <br>
 
