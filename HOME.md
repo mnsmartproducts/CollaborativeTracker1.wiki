@@ -145,7 +145,7 @@ O usuário não precisa se identificar. Ele só precisa compartilhar os **locais
 
 O usuário precisa informar ainda se está "sem sintomas", se "sente os sintomas, mas não tem a confirmação da contaminação" ou se é um "caso confirmado de contaminação". <br>
 
-Ao longo da evolução da epidemia, o usuário será convidado a atualizar essas informações **com um clique**, cada vez que receber uma notificação no telefone. <br>
+Ao longo da evolução da epidemia, o usuário será convidado a atualizar essas informações **com um clique**, cada vez que receber uma notificação no telefone. <br><br>
 
 **Mapas e gráficos**  <br>
 O software traça uma série de mapas de calor e gráficos orientativos para leigos e especialistas, entre eles as "rotas de maior circulação do vírus" e o histórico da evolução do contágio nestas rotas. <br><br>
