@@ -8,7 +8,7 @@
     ·
     <a href="#portuguese">Portuguese</a>
     ·
-    <a href="#chinese">Chinese (Simplified)</a>
+    <a href="#chinese">Chinese</a>
 </p>
 
 <br>
