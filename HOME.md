@@ -151,9 +151,12 @@ Ao longo da evolução da epidemia, o usuário será convidado a atualizar essas
 O software traça uma série de mapas de calor e gráficos orientativos para leigos e especialistas, entre eles as "rotas de maior circulação do vírus" e o histórico da evolução do contágio nestas rotas. 
 <br>
 
+**Desenvolvimento do software**  <br>
+O código fonte do **COVID-19 CollaborativeTracker** está disponível na plataforma colaborativa de desenvolvimento [Github](https://github.com/imagine-apps/COVID-19) para livre utilização e contribuição da **comunidade de desenvolvedores de software aberto**. <br>
+
 **Apoiadores**  <br>
-As seguintes organizações e empresas apoiam a iniciativa: <br>
-  - Colaboram com assessoria técnica nos protocolos de saúde recomendados. <br>
+As seguintes comunidades e organizações apoiam a iniciativa: <br>
+  - Colaboram com assessoria técnica nos protocolos internacionais de saúde. <br>
     - **Hospital Albert Eisntein** (contato em andamento) 
     - **Comissão técnica de acompanhamento do COVID-19 no Ministério da Saúde** (contato em andamento) <br>
     - **Comissão técnica de acompanhamento do COVID-19 no Governo do Estado de São Paulo** (contato em andamento) <br>
@@ -166,14 +169,10 @@ As seguintes organizações e empresas apoiam a iniciativa: <br>
   - Diversos veículos de comunicação colaboram com a divulgação da iniciativa, entre eles: <br>
     - **Veículo de comunicação 1** <br>
 
-**Como baixar a APP**  <br>
-O código fonte do **COVID-19 CollaborativeTracker** está disponível sob a licença **MIT License** na plataforma [Github](https://github.com/imagine-apps/COVID-19) para livre utilização e contribuição da **comunidade de desenvolvedores de software aberto**. 
+**App mobile**  <br>
+O projeto de desenvolvimento do software é coordenado segundo a "organização Github" **ImagineApps** que disponibiliza gratuitamente a versão estável mais recente nas *app stores* das plataformas Android e iOS.
 
-O projeto de desenvolvimento do software é coordenado pela "organização Github" **ImagineApps** que disponibiliza gratuitamente a versão estável mais recente nas *app stores* das plataformas Android e iOS.
-
-A previsão de lançamento de novas versões da *apps* pode ser acompanhada na página web de informações do projeto em   
-https://imagine-apps.github.io/COVID-19/#portuguese .
-
+O cronograma de lançamento de novas versões pode ser acompanhado na página web do projeto em [https://imagine-apps.github.io/COVID-19](https://imagine-apps.github.io/COVID-19/#portuguese).
 <br>
 
 <p align="center"><a href="#start">voltar</a></p>
