@@ -1,7 +1,8 @@
 <a name="start"></a>
 
 ### COVID-19 CollaborativeTracker
-*Collaborative tool to map COVID-19's transmission on public routes.*<br>
+Collaborative tool to map COVID-19's transmission on public routes.<br>
+## 
 
 <p>
     <a href="#spanish">Spanish</a>
@@ -34,27 +35,32 @@ The user still needs to inform if he is "without symptoms", if he "feels the sym
 Over the course of the epidemic, the user will be asked to update this information ** with one click **, each time they receive a notification on the phone. <br>
 
 **Maps and graphics** <br>
-The software draws a series of heat maps and graphical guidelines for laypeople and specialists, among them the "routes with the greatest circulation of the virus" and the history of the evolution of contagion on these routes.
+The software draws a series of "**heat maps**" and graphical guidelines for laypeople and specialists, among them the "routes with the greatest circulation of the virus" and the history of the evolution of contagion on these routes.
 <br>
 
-**License to use** <br>
-The software is available to the international community under the [MIT License](https://github.com/imagine-apps/COVID-19/blob/master/LICENSE.txt). <br>
-
 **Supporters** <br>
-The following organizations and companies support the initiative:<br>
-  - Collaborate with technical advice on the recommended health protocols.
+The following communities and organizations support the initiative: <br>
+  - The source code for ***COVID-19 CollaborativeTracker*** is available on the [Github](https://github.com/imagine-apps/COVID-19) platform for free use and contribution of the **open source community**. <br>
+
+  - Collaborate with technical advice on international health protocols: <br>
     - **Hospital Albert Einstein, São Paulo, Brazil.** (contact in progress)
     - **COVID-19 technical monitoring committee at the Brazilian Ministry of Health** (contact in progress)
     - **COVID-19 technical follow-up commission in the São Paulo State Government** (contact in progress) <br>
 
-  - Collaborate with infrastructure and technical assistance to the software developer community.
-    - **RedHat-IBM** (contact in progress)
-    - **AWS-Amazon** (contact in progress) <br>
+  - Collaborate with infrastructure and tools for the open-source community: <br>
+    - ** Github (Microsoft) ** <br>
+    - ** RedHat (IBM) ** (contact in progress) <br>
+    - ** AWS (Amazon) ** (contact in progress) <br>
 
-  - Collaborate to publicize the initiative <br>
-    - **Communication vehicle 1** <br>
+  - Several communication vehicles also collaborate with the dissemination of the initiative. <br> <br>
+
+** Mobile app ** <br>
+The software development project is coordinated according to the "Github organization" ** ImagineApps ** which makes the latest stable version available for free on the * app stores * of Android and iOS platforms.
+
+The release schedule for new versions can be followed on the project's web page at [https://imagine-apps.github.io/COVID-19](https://imagine-apps.github.io/COVID-19/#start). <br><br>
 
 <br>
+
 <p align="center"><a href="#start">back</a></p>
 
 ## 
@@ -67,8 +73,8 @@ The following organizations and companies support the initiative:<br>
 <br>
 
 ### COVID-19 CollaborativeTracker (Rastreador colaborativo)
-*Herramienta de colaboración para mapear la transmisión de COVID-19 en rutas públicas.*
-<br>
+Herramienta de colaboración para mapear la transmisión de COVID-19 en rutas públicas. <br>
+##
 
 **Qué es** <br>
 **Aplicación de software de código abierto** que mapea el potencial de transmisión de COVID-19 en las rutas de transporte público. <br>
@@ -94,23 +100,28 @@ En el transcurso de la epidemia, se le pedirá al usuario que actualice estas in
 El software dibuja una serie de mapas de calor y pautas gráficas para laicos y especialistas, entre ellos las "rutas con mayor circulación del virus" y la historia de la evolución del contagio en estas rutas.
 <br>
 
-**Licencia de uso** <br>
-El software está disponible para la comunidad internacional bajo la modalidad [MIT License](https://github.com/imagine-apps/COVID-19/blob/master/LICENSE.txt). <br>
-
 **Colaboradores** <br>
-Las siguientes organizaciones y empresas apoyan la iniciativa: <br>
+Las siguientes comunidades y organizaciones apoyan la iniciativa: <br>
+  - El código fuente de *** COVID-19 CollaborativeTracker *** está disponible en la plataforma [Github] (https://github.com/imagine-apps/COVID-19) para uso gratuito y contribución de la comunidad de desarrolladores ** software abierto **. <br>
 
-  - Colaboran con asesoramiento técnico sobre los protocolos de salud recomendados. <br>
+  - Colaborar con asesoramiento técnico sobre protocolos sanitarios internacionales: <br>
     - **Hospital Albert Eisntein, São Paulo, Brazil.** (contacto en curso)
     - **Ministerio de Salud de Brasil - Comisión de seguimiento técnico de COVID-19.** (contacto en curso) <br>
     - **Gobierno del Estado de São Paulo - Comisión de seguimiento técnico COVID-19.** (contacto en curso) <br>
 
-  - Colaboran con infraestructura y asistencia técnica a la comunidad de desarrolladores de software.
-    - **RedHat-IBM** (contacto en progreso)
-    - **AWS-Amazon** (contacto en progreso) <br>
+  - Colaborar con infraestructura y herramientas para la comunidad de desarrolladores de código abierto: <br>
+    - **Github (Microsoft)** <br>
+    - **RedHat (IBM)** (contacto en progreso) <br>
+    - **AWS (Amazon)** (contacto en progreso) <br>
 
-  - Colaboran para dar a conocer la iniciativa <br>
-    - **Vehículo de comunicación 1** <br>
+  - Varios vehículos de comunicación también colaboran con la difusión de la iniciativa. <br> <br>
+
+**Aplicación móvil** <br>
+El proyecto de desarrollo de software se coordina de acuerdo con la "organización Github" **ImagineApps** que pone a disposición la última versión estable de forma gratuita en las ***app stores*** de las plataformas Android e iOS.
+
+El cronograma de lanzamiento de nuevas versiones se puede seguir en la página web del proyecto en [https://imagine-apps.github.io/COVID-19](https://imagine-apps.github.io/COVID-19/#spanish). <br><br>
+
+<br>
 
 <p align="center"><a href="#start">volver</a></p>
 
