@@ -151,23 +151,21 @@ Ao longo da evolução da epidemia, o usuário será convidado a atualizar essas
 O software traça uma série de mapas de calor e gráficos orientativos para leigos e especialistas, entre eles as "rotas de maior circulação do vírus" e o histórico da evolução do contágio nestas rotas. 
 <br>
 
-**Desenvolvimento do software**  <br>
-O código fonte do **COVID-19 CollaborativeTracker** está disponível na plataforma colaborativa de desenvolvimento [Github](https://github.com/imagine-apps/COVID-19) para livre utilização e contribuição da **comunidade de desenvolvedores de software aberto**. <br>
-
 **Apoiadores**  <br>
 As seguintes comunidades e organizações apoiam a iniciativa: <br>
+  - O código fonte do **COVID-19 CollaborativeTracker** está disponível na plataforma colaborativa [Github](https://github.com/imagine-apps/COVID-19) para livre utilização e contribuição da **comunidade de desenvolvedores de software aberto**. <br>
+
   - Colaboram com assessoria técnica nos protocolos internacionais de saúde. <br>
     - **Hospital Albert Eisntein** (contato em andamento) 
     - **Comissão técnica de acompanhamento do COVID-19 no Ministério da Saúde** (contato em andamento) <br>
     - **Comissão técnica de acompanhamento do COVID-19 no Governo do Estado de São Paulo** (contato em andamento) <br>
 
-  - Colaboram com infraestrutura e assessoria técnica à comunidade de desenvolvedores de software aberto. <br>
+  - Colaboram com infraestrutura e ferramentas para a comunidade de desenvolvedores de software aberto. <br>
     - **Github (Microsoft)** <br>
     - **RedHat (IBM)** (contato em andamento) <br>
     - **AWS (Amazon)** (contato em andamento) <br>
 
-  - Diversos veículos de comunicação colaboram com a divulgação da iniciativa, entre eles: <br>
-    - **Veículo de comunicação 1** <br>
+  - Diversos veículos de comunicação colaboram ainda com a divulgação da iniciativa. <br>
 
 **App mobile**  <br>
 O projeto de desenvolvimento do software é coordenado segundo a "organização Github" **ImagineApps** que disponibiliza gratuitamente a versão estável mais recente nas *app stores* das plataformas Android e iOS.
