@@ -1,9 +1,11 @@
-<a name="start"></a>
+<a name="english"></a>
 
 ### ENGLISH TITLE 1
 Text, text, text. <br>
 
 <p> 
+    <a href="#english">English</a>
+    ·
     <a href="#spanish">Spanish</a>
     ·
     <a href="#portuguese">Portuguese</a>
@@ -18,7 +20,15 @@ Text, text, text
 - Bullet
 
 <br>
-<p align="center"><a href="#start">back</a></p>
+<p align="center">    
+    <a href="#english">English</a>
+    ·
+    <a href="#spanish">Spanish</a>
+    ·
+    <a href="#portuguese">Portuguese</a>
+    ·
+    <a href="#chinese">Chinese</a>
+</p>
 
 ## 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
@@ -37,7 +47,15 @@ Texto, texto, texto
 - Artículo
 
 <br>
-<p align="center"><a href="#start">volver</a></p>
+<p align="center">    
+    <a href="#english">English</a>
+    ·
+    <a href="#spanish">Spanish</a>
+    ·
+    <a href="#portuguese">Portuguese</a>
+    ·
+    <a href="#chinese">Chinese</a>
+</p>
 
 ## 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
@@ -56,7 +74,15 @@ Texto, texto, texto
 - Item
 
 <br>
-<p align="center"><a href="#start">voltar</a></p>
+<p align="center">    
+    <a href="#english">English</a>
+    ·
+    <a href="#spanish">Spanish</a>
+    ·
+    <a href="#portuguese">Portuguese</a>
+    ·
+    <a href="#chinese">Chinese</a>
+</p>
 
 ## 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
@@ -75,7 +101,14 @@ Texto, texto, texto
 - 物品
 
 <br>
-<p align="center"><a href="#start">回来</a></p>
+<p align="center">    
+    <a href="#english">English</a>
+    ·
+    <a href="#spanish">Spanish</a>
+    ·
+    <a href="#portuguese">Portuguese</a>
+    ·
+    <a href="#chinese">Chinese</a></p>
 
 ## 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
